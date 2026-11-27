@@ -1,0 +1,51 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "zm:frostbite_climber",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/zapoc/frostbite_climber"
+      },
+      "geometry": {
+        "default": "geometry.zapoc_zombie"
+      },
+      "animations": {
+        "move": "animation.zapoc.move",
+        "arms": "animation.zapoc.zombie_arms",
+        "look": "animation.zapoc.look_at_target",
+        "baby": "animation.zapoc.baby_head",
+        "climb": "animation.zapoc.climb",
+        "blade": "animation.zapoc.blade_swing"
+      },
+      "scripts": {
+        "animate": [
+          {
+            "move": "query.is_on_ground"
+          },
+          "arms",
+          {
+            "blade": "query.property('zm:blade')"
+          },
+          "look",
+          {
+            "baby": "query.is_baby"
+          },
+          {
+            "climb": "!query.is_on_ground && query.vertical_speed > 0.02"
+          }
+        ]
+      },
+      "render_controllers": [
+        "controller.render.zapoc_default"
+      ],
+      "enable_attachables": true,
+      "spawn_egg": {
+        "base_color": "#9fd8ff",
+        "overlay_color": "#8b1a1a"
+      }
+    }
+  }
+}

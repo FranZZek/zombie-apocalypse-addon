@@ -1,0 +1,290 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.zapoc.move": {
+      "loop": true,
+      "bones": {
+        "rightLeg": {
+          "rotation": [
+            "Math.cos(query.modified_distance_moved * 38.17) * query.modified_move_speed * 57.3",
+            0,
+            0
+          ]
+        },
+        "leftLeg": {
+          "rotation": [
+            "-(Math.cos(query.modified_distance_moved * 38.17) * query.modified_move_speed * 57.3)",
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.zapoc.zombie_arms": {
+      "loop": true,
+      "bones": {
+        "rightArm": {
+          "rotation": [
+            "-90 - Math.sin(variable.attack_time * 180) * 40 + Math.sin(query.life_time * 60) * 3",
+            0,
+            0
+          ]
+        },
+        "leftArm": {
+          "rotation": [
+            "-90 - Math.sin(variable.attack_time * 180) * 40 - Math.sin(query.life_time * 60) * 3",
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.zapoc.look_at_target": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "rotation": [
+            "Math.clamp(query.target_x_rotation, -60, 60)",
+            "Math.clamp(query.target_y_rotation, -70, 70)",
+            0
+          ]
+        }
+      }
+    },
+    "animation.zapoc.baby_head": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "scale": 1.5
+        }
+      }
+    },
+    "animation.zapoc.climb": {
+      "loop": true,
+      "override_previous_animation": true,
+      "bones": {
+        "rightArm": {
+          "rotation": [
+            "-155 + Math.sin(query.life_time * 400) * 25",
+            0,
+            0
+          ]
+        },
+        "leftArm": {
+          "rotation": [
+            "-155 - Math.sin(query.life_time * 400) * 25",
+            0,
+            0
+          ]
+        },
+        "rightLeg": {
+          "rotation": [
+            "-25 + Math.sin(query.life_time * 400) * 30",
+            0,
+            0
+          ]
+        },
+        "leftLeg": {
+          "rotation": [
+            "-25 - Math.sin(query.life_time * 400) * 30",
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.zapoc.leap": {
+      "loop": true,
+      "override_previous_animation": true,
+      "bones": {
+        "rightArm": {
+          "rotation": [
+            -140,
+            0,
+            0
+          ]
+        },
+        "leftArm": {
+          "rotation": [
+            -140,
+            0,
+            0
+          ]
+        },
+        "rightLeg": {
+          "rotation": [
+            25,
+            0,
+            0
+          ]
+        },
+        "leftLeg": {
+          "rotation": [
+            -25,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.zapoc.fall": {
+      "loop": true,
+      "override_previous_animation": true,
+      "bones": {
+        "rightArm": {
+          "rotation": [
+            -120,
+            0,
+            10
+          ]
+        },
+        "leftArm": {
+          "rotation": [
+            -120,
+            0,
+            -10
+          ]
+        },
+        "rightLeg": {
+          "rotation": [
+            -10,
+            0,
+            0
+          ]
+        },
+        "leftLeg": {
+          "rotation": [
+            10,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.zapoc.crouch": {
+      "loop": true,
+      "override_previous_animation": true,
+      "bones": {
+        "rightLeg": {
+          "rotation": [
+            -30,
+            0,
+            0
+          ]
+        },
+        "leftLeg": {
+          "rotation": [
+            -30,
+            0,
+            0
+          ]
+        },
+        "body": {
+          "rotation": [
+            20,
+            0,
+            0
+          ]
+        },
+        "head": {
+          "rotation": [
+            -20,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.zapoc.wing_flap": {
+      "loop": true,
+      "bones": {
+        "wing_r": {
+          "rotation": [
+            0,
+            0,
+            "Math.sin(query.life_time * 540) * 25"
+          ]
+        },
+        "wing_l": {
+          "rotation": [
+            0,
+            0,
+            "-Math.sin(query.life_time * 540) * 25"
+          ]
+        },
+        "wingtip_r": {
+          "rotation": [
+            0,
+            0,
+            "Math.sin(query.life_time * 540 - 40) * 20"
+          ]
+        },
+        "wingtip_l": {
+          "rotation": [
+            0,
+            0,
+            "-Math.sin(query.life_time * 540 - 40) * 20"
+          ]
+        }
+      }
+    },
+    "animation.zapoc.wing_fold": {
+      "loop": true,
+      "bones": {
+        "wing_r": {
+          "scale": 0.01
+        },
+        "wing_l": {
+          "scale": 0.01
+        }
+      }
+    },
+    "animation.zapoc.glide": {
+      "loop": true,
+      "override_previous_animation": true,
+      "bones": {
+        "rightArm": {
+          "rotation": [
+            -90,
+            0,
+            0
+          ]
+        },
+        "leftArm": {
+          "rotation": [
+            -90,
+            0,
+            0
+          ]
+        },
+        "rightLeg": {
+          "rotation": [
+            10,
+            0,
+            0
+          ]
+        },
+        "leftLeg": {
+          "rotation": [
+            10,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.zapoc.blade_swing": {
+      "loop": true,
+      "override_previous_animation": true,
+      "bones": {
+        "rightArm": {
+          "rotation": [
+            "-90 - 100 * Math.sin(variable.attack_time * 180) + Math.sin(query.life_time * 60) * 3",
+            "-20 * Math.sin(variable.attack_time * 180)",
+            0
+          ]
+        }
+      }
+    }
+  }
+}

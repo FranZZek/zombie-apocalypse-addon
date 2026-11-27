@@ -1,0 +1,47 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "zm:drowned_normal",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/zapoc/drowned_normal"
+      },
+      "geometry": {
+        "default": "geometry.zapoc_drowned"
+      },
+      "animations": {
+        "move": "animation.zapoc.move",
+        "arms": "animation.zapoc.zombie_arms",
+        "look": "animation.zapoc.look_at_target",
+        "baby": "animation.zapoc.baby_head",
+        "blade": "animation.zapoc.blade_swing"
+      },
+      "scripts": {
+        "animate": [
+          {
+            "move": "query.is_on_ground"
+          },
+          "arms",
+          {
+            "blade": "query.property('zm:blade')"
+          },
+          "look",
+          {
+            "baby": "query.is_baby"
+          }
+        ]
+      },
+      "render_controllers": [
+        "controller.render.zapoc_default"
+      ],
+      "enable_attachables": true,
+      "spawn_egg": {
+        "base_color": "#3a7f8a",
+        "overlay_color": "#2b4a8c"
+      }
+    }
+  }
+}

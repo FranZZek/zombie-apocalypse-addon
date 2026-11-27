@@ -1,0 +1,309 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.zapoc_flying",
+        "texture_width": 64,
+        "texture_height": 64,
+        "visible_bounds_width": 4,
+        "visible_bounds_height": 3.5,
+        "visible_bounds_offset": [
+          0,
+          1.25,
+          0
+        ]
+      },
+      "bones": [
+        {
+          "name": "head",
+          "pivot": [
+            0,
+            24,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -4,
+                24,
+                -4
+              ],
+              "size": [
+                8,
+                8,
+                8
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "body",
+          "pivot": [
+            0,
+            24,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -4,
+                12,
+                -2
+              ],
+              "size": [
+                8,
+                12,
+                4
+              ],
+              "uv": [
+                16,
+                16
+              ]
+            }
+          ]
+        },
+        {
+          "name": "rightArm",
+          "pivot": [
+            -5,
+            22,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -8,
+                12,
+                -2
+              ],
+              "size": [
+                4,
+                12,
+                4
+              ],
+              "uv": [
+                40,
+                16
+              ]
+            }
+          ]
+        },
+        {
+          "name": "leftArm",
+          "pivot": [
+            5,
+            22,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                4,
+                12,
+                -2
+              ],
+              "size": [
+                4,
+                12,
+                4
+              ],
+              "uv": [
+                40,
+                16
+              ],
+              "mirror": true
+            }
+          ]
+        },
+        {
+          "name": "rightLeg",
+          "pivot": [
+            -1.9,
+            12,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -3.9,
+                0,
+                -2
+              ],
+              "size": [
+                4,
+                12,
+                4
+              ],
+              "uv": [
+                0,
+                16
+              ]
+            }
+          ]
+        },
+        {
+          "name": "leftLeg",
+          "pivot": [
+            1.9,
+            12,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -0.1,
+                0,
+                -2
+              ],
+              "size": [
+                4,
+                12,
+                4
+              ],
+              "uv": [
+                0,
+                16
+              ],
+              "mirror": true
+            }
+          ]
+        },
+        {
+          "name": "rightItem",
+          "pivot": [
+            -6,
+            15,
+            1
+          ],
+          "parent": "rightArm",
+          "neverRender": true
+        },
+        {
+          "name": "leftItem",
+          "pivot": [
+            6,
+            15,
+            1
+          ],
+          "parent": "leftArm",
+          "neverRender": true
+        },
+        {
+          "name": "wing_r",
+          "parent": "body",
+          "pivot": [
+            -4,
+            22,
+            6
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -18,
+                22,
+                2
+              ],
+              "size": [
+                14,
+                1,
+                10
+              ],
+              "uv": [
+                0,
+                32
+              ]
+            }
+          ]
+        },
+        {
+          "name": "wingtip_r",
+          "parent": "wing_r",
+          "pivot": [
+            -18,
+            22,
+            6
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -28,
+                22,
+                3
+              ],
+              "size": [
+                10,
+                1,
+                7
+              ],
+              "uv": [
+                0,
+                44
+              ]
+            }
+          ]
+        },
+        {
+          "name": "wing_l",
+          "parent": "body",
+          "pivot": [
+            4,
+            22,
+            6
+          ],
+          "cubes": [
+            {
+              "origin": [
+                4,
+                22,
+                2
+              ],
+              "size": [
+                14,
+                1,
+                10
+              ],
+              "uv": [
+                0,
+                32
+              ],
+              "mirror": true
+            }
+          ]
+        },
+        {
+          "name": "wingtip_l",
+          "parent": "wing_l",
+          "pivot": [
+            18,
+            22,
+            6
+          ],
+          "cubes": [
+            {
+              "origin": [
+                18,
+                22,
+                3
+              ],
+              "size": [
+                10,
+                1,
+                7
+              ],
+              "uv": [
+                0,
+                44
+              ],
+              "mirror": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

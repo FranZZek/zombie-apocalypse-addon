@@ -1,0 +1,59 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "zm:husk_flying",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/zapoc/husk_flying"
+      },
+      "geometry": {
+        "default": "geometry.zapoc_flying"
+      },
+      "animations": {
+        "move": "animation.zapoc.move",
+        "arms": "animation.zapoc.zombie_arms",
+        "look": "animation.zapoc.look_at_target",
+        "baby": "animation.zapoc.baby_head",
+        "glide": "animation.zapoc.glide",
+        "flap": "animation.zapoc.wing_flap",
+        "fold": "animation.zapoc.wing_fold",
+        "blade": "animation.zapoc.blade_swing"
+      },
+      "scripts": {
+        "animate": [
+          {
+            "move": "query.is_on_ground"
+          },
+          "arms",
+          {
+            "blade": "query.property('zm:blade')"
+          },
+          "look",
+          {
+            "baby": "query.is_baby"
+          },
+          {
+            "glide": "!query.is_on_ground"
+          },
+          {
+            "flap": "!query.is_on_ground"
+          },
+          {
+            "fold": "query.is_on_ground"
+          }
+        ]
+      },
+      "render_controllers": [
+        "controller.render.zapoc_default"
+      ],
+      "enable_attachables": true,
+      "spawn_egg": {
+        "base_color": "#b59a62",
+        "overlay_color": "#c9c9d6"
+      }
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Zombie Apocalypse 2 BP",
+    "description": "Zombie Apocalypse 2 v1.2.0. Added Multiplier Zombie; spawn gear restricted to swords, axes, spears and armor. Existing spawn and horde behavior retained.",
+    "uuid": "6cf4a584-8349-474d-9e14-cf9537327fcc",
+    "version": [
+      1,
+      2,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      30
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "description": "Zombie Apocalypse 2 data",
+      "uuid": "d35f24fb-fe26-43f7-920d-7a359ccd814b",
+      "version": [
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "description": "Breaker AI, gear and weapon style",
+      "uuid": "0e37241f-f310-4f33-a20e-d25eba381365",
+      "version": [
+        1,
+        2,
+        0
+      ],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "afc89a6c-2d87-4461-915e-7707d551e9f4",
+      "version": [
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "module_name": "@minecraft/server",
+      "version": [
+        1,
+        2,
+        0
+      ]
+    }
+  ]
+}

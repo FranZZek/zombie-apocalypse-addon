@@ -1,0 +1,40 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Zombie Apocalypse 2 RP",
+    "description": "Zombie Apocalypse 2 v1.2.0 resource pack with Multiplier Zombie indicator texture.",
+    "uuid": "afc89a6c-2d87-4461-915e-7707d551e9f4",
+    "version": [
+      1,
+      2,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      30
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "description": "Zombie Apocalypse 2 resources",
+      "uuid": "3d3d01bc-727b-4284-866b-c484bd316c44",
+      "version": [
+        1,
+        2,
+        0
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "6cf4a584-8349-474d-9e14-cf9537327fcc",
+      "version": [
+        1,
+        2,
+        0
+      ]
+    }
+  ]
+}
